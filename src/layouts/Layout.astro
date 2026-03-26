@@ -1,0 +1,63 @@
+---
+import "../styles/global.css";
+interface Props {
+  title?: string;
+}
+const { title = "Ramatu & Dominic — April 11" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+
+    <!-- Open Graph / Link Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ramatu & Dominic — Wedding Invitation" />
+    <meta
+      property="og:description"
+      content="Join us to celebrate the wedding of Ramatu & Dominic on Saturday, April 11, 2026 in Kano, Nigeria."
+    />
+    <meta
+      property="og:image"
+      content="https://weddinginvitation-domwedsramatu.netlify.app/images/og-thumbnail.jpg"
+    />
+    <meta
+      property="og:url"
+      content="https://weddinginvitation-domwedsramatu.netlify.app/"
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Ramatu & Dominic — Wedding Invitation"
+    />
+    <meta
+      name="twitter:description"
+      content="Join us to celebrate the wedding of Ramatu & Dominic on Saturday, April 11, 2026 in Kano, Nigeria."
+    />
+    <meta
+      name="twitter:image"
+      content="https://weddinginvitation-domwedsramatu.netlify.app/images/og-thumbnail.jpg"
+    />
+
+    <!-- General Meta -->
+    <meta
+      name="description"
+      content="Join us to celebrate the wedding of Ramatu & Dominic on Saturday, April 11, 2026 in Kano, Nigeria."
+    />
+    <meta name="generator" content={Astro.generator} />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <slot />
+    <script src="/scripts/main.js" is:inline></script>
+  </body>
+</html>

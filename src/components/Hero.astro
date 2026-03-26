@@ -1,0 +1,61 @@
+---
+// Hero section component
+---
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="hero-eyebrow">We're getting married</p>
+    <h1 class="hero-title">
+      <span class="first">Ramatu</span>
+      <span class="amp">&</span>
+      <span class="second">Dominic</span>
+    </h1>
+    <div class="hero-meta">
+      <div class="hero-meta-line">
+        <div class="meta-bar"></div><span class="meta-text"
+          >Saturday, April 11, 2026</span
+        >
+      </div>
+      <div class="hero-meta-line">
+        <div class="meta-bar"></div><span class="meta-text"
+          >10:30 AM · Kano, Nigeria</span
+        >
+      </div>
+    </div>
+    <div class="hero-cta"><a href="#rsvp" class="btn">RSVP Now</a></div>
+  </div>
+  <div class="hero-img">
+    <div class="image-placeholder"></div>
+  </div>
+</section>
+
+<style>
+  .image-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #2a2017 0%, #4a3020 50%, #2a2017 100%);
+    box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .image-placeholder::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    border: 2px dashed rgba(201, 168, 124, 0.3);
+    border-radius: 8px;
+  }
+
+  .image-placeholder::after {
+    content: "📷";
+    font-size: 3rem;
+    opacity: 0.3;
+    color: #c9a87c;
+  }
+</style>
